@@ -1,0 +1,19 @@
+# Function that checks a score and gives study feedback
+def study_feedback(score):
+    # Boolean conditions for score ranges
+    if score < 70:
+        return "You should study more! 📚"
+    elif 70 <= score <= 85:
+        return "You're doing okay, but a little more study could help! 💪"
+    elif 85 < score <= 89:
+        return "Great job! You're very close to the top! 🌟"
+    elif score >= 90:
+        return "Excellent work! You're a star student! 🏆"
+    else:
+        return "Invalid score. Please enter a number between 0 and 100."
+
+# Ask user for input
+score = int(input("Enter your score: "))
+
+# Call the function and show feedback
+print(study_feedback(score))
